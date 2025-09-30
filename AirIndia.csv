@@ -1,0 +1,243 @@
+PASSENGER ID,      NAME,     AGE,GENDER,SEAT CLASS,SEAT NUMBER,           BOARDING CITY,,        DESTINATION CITY,,   FLIGHT DURATION(HOURS),,   HAS MEDICAL CONDITION,,         TRAVEL PURPOSE,,        CABIN LOCATION,,EVACUATED,OUTCOME,REGION,CASTE,PROFESSION,            FAMILY STATUS,,STATE,   RELIGION
+1,Vishwash Kr Ramesh,40,Male,Business,11A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Survived,North,General,Business,With Family,,Tamil Nadu,Hindu
+2,Ayesha Siddiqui,43,Female,Business,7B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,Central,General,Other,With Family,,Punjab,Muslim
+3,Harpreet Singh,67,Male,Business,11C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,North,General,Retired,With Family,,Punjab,Sikh
+4,Mary Fernandes,24,Female,Business,18A,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,North,SC,Student,Single,,Gujarat,Christian
+5,Meera Nair,39,Female,Business,13C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,General,Self-Employed,With Family,,West Bengal,Hindu
+6,Rehan Ali,76,Male,Business,24B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,North,General,Retired,Single,,Tamil Nadu,Muslim
+7,Simran Kaur,33,Female,Business,30E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,West,SC,Business,With Family,,West Bengal,Sikh
+8,John D’Souza,45,Male,First,19D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,North,ST,Homemaker,With Family,,Uttar Pradesh,Christian
+9,Rakesh Sharma,62,Male,Business,14E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,Central,Other,Retired,With Family,,Gujarat,Hindu
+10,Fatima Qureshi,28,Female,Business,25C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,OBC,Student,With Family,,West Bengal,Muslim
+11,Gurpreet Kaur,53,Female,Business,30A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,South,ST,Other,Single,,Gujarat,Sikh
+12,Angela D’Costa,74,Female,Business,1A,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,South,OBC,Retired,With Family,,Tamil Nadu,Christian
+13,Kavita Joshi,36,Female,First,25B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,General,Self-Employed,Single,,Punjab,Hindu
+14,Imran Sheikh,49,Male,Business,23C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,West,ST,Business,With Family,,Gujarat,Muslim
+15,Manjit Singh,70,Male,Business,19B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,North,ST,Retired,With Family,,Karnataka,Sikh
+16,Peter Rodrigues,26,Male,Business,18B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,West,ST,Student,With Family,,Uttar Pradesh,Christian
+17,Arjun Verma,64,Male,Business,14D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,East,General,Retired,With Family,,Maharashtra,Hindu
+18,Zoya Khan,31,Female,Business,14B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,Central,General,Homemaker,Single,,Punjab,Muslim
+19,Balwinder Singh,59,Male,Business,30B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,South,General,Retired,With Family,,Punjab,Sikh
+20,Joseph Pinto,22,Male,Economy,14F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,General,Student,With Family,,West Bengal,Christian
+21,Sneha Deshmukh,41,Female,Economy,2A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,OBC,Other,With Family,,Gujarat,Hindu
+22,Tanveer Hussain,66,Male,Economy,13A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,West,General,Retired,With Family,,Karnataka,Muslim
+23,Navdeep Kaur,35,Female,Economy,11B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,North,OBC,Self-Employed,Single,,Gujarat,Sikh
+24,RebeccaThomas,73,Female,Economy,17C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,South,General,Retired,Single,,West Bengal,Christian
+25,Vishal Iyer,47,Male,Economy,17A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,South,Other,Business,Single,,Maharashtra,Hindu
+26,Sana Mirza,60,Female,Economy,7F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,East,OBC,Retired,With Family,,Uttar Pradesh,Muslim
+27,Tamojeet Pal,23,Male,Economy,2A,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,West,General,Student,With Family,,Gujarat,Sikh
+28,David Paul,38,Male,Economy,29B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,North,Other,Homemaker,Single,,Gujarat,Christian
+29,Priya Tripathi,56,Female,Economy,22B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,South,General,Retired,Single,,Punjab,Hindu
+30,Feroze Ahmed,27,Male,Business,1B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,South,General,Student,Single,,Tamil Nadu,Muslim
+31,Jaspreet Kaur,68,Female,Economy,8B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,South,General,Retired,Single,,Punjab,Sikh
+32,Christina George,32,Female,First,17D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,East,General,Other,With Family,,West Bengal,Christian
+33,Suresh Reddy,44,Male,Economy,26C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,South,OBC,Self-Employed,With Family,,West Bengal,Hindu
+34,Nida Parveen,75,Female,Business,22F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,OBC,Retired,Single,,Uttar Pradesh,Muslim
+35,Amritpal Singh,30,Male,Economy,10F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,OBC,Business,With Family,,Karnataka,Sikh
+36,Samuel Mathew,55,Male,Economy,10C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,West,OBC,Homemaker,With Family,,Punjab,Christian
+37,Nandini Ghosh,29,Female,Economy,3C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,South,OBC,Other,Single,,Maharashtra,Hindu
+38,Mohammed Irfan,48,Male,First,16E,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,West,Other,Self-Employed,With Family,,Uttar Pradesh,Muslim
+39,Rajdeep Singh,72,Male,Economy,25D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,South,OBC,Retired,With Family,,Punjab,Sikh
+40,Grace D’Mello,25,Female,Economy,18E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,Central,SC,Student,Single,,Tamil Nadu,Christian
+41,Rohit Chauhan,63,Male,Economy,27F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,North,General,Retired,With Family,,Karnataka,Hindu
+42,Yasmin Bano,34,Female,Business,5B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,General,Business,With Family,,Maharashtra,Muslim
+43,Gagandeep Kaur,42,Female,Business,29E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,East,General,Homemaker,Single,,Punjab,Sikh
+44,Anthony Dias,78,Male,Economy,24E,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,General,Retired,With Family,,Punjab,Christian
+45,Lakshmi Narayan,37,Female,Economy,27D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,North,General,Other,With Family,,Tamil Nadu,Hindu
+46,Arif Ansari,50,Male,Economy,13C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,West,ST,Self-Employed,With Family,,Uttar Pradesh,Muslim
+47,Charanjit Singh,21,Male,Economy,8F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,South,SC,Student,With Family,,Maharashtra,Sikh
+48,Carol Miranda,40,Female,Business,19B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,North,General,Business,Single,,Gujarat,Christian
+49,Anjali Mishra,61,Female,Business,19F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,South,General,Retired,With Family,,Uttar Pradesh,Hindu
+50,Shabnam Jahan,46,Female,First,26E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,SC,Homemaker,Single,,Gujarat,Muslim
+51,Satnam Singh,77,Female,Economy,21D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,Central,OBC,Retired,With Family,,Uttar Pradesh,Sikh
+52,Daniel Joseph,52,Male,Economy,28B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,West,OBC,Other,With Family,,Gujarat,Christian
+53,Kiran Rao,69,Male,Economy,6D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,East,General,Retired,Single,,Gujarat,Hindu
+54,Bilal Qadri,57,Male,Economy,16E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,North,General,Retired,With Family,,Maharashtra,Muslim
+55,Jaskaran Singh,65,Male,Economy,12D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,West,Other,Self-Employed,With Family,,Uttar Pradesh,Sikh
+56,Teresa Gomes,54,Male,Economy,24E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,Central,OBC,Retired,With Family,,Gujarat,Christian
+57,Deepak Bhatia,71,Male,Economy,8C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,North,General,Business,Single,,Uttar Pradesh,Hindu
+58,Nazia Rehman,33,Male,First,4A,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,General,Student,With Family,,Punjab,Muslim
+59,Harmanpreet Kaur,24,Female,Economy,3E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,South,General,Retired,With Family,,West Bengal,Sikh
+60,Michael D’Silva,67,Female,Economy,25E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,Central,OBC,Homemaker,With Family,,Punjab,Christian
+61,Swati Kulkarni,45,Female,Economy,9F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,OBC,Student,With Family,,Gujarat,Hindu
+62,Faizan Haider,26,Male,Economy,10F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,Central,Other,Retired,With Family,,West Bengal,Muslim
+63,Sukhwinder Singh,59,Male,First,30C,Ahmedabad,,London Gatwick,,2,,Yes,,Leisure,,Middle,,Yes,Not Survived,Central,OBC,Other,With Family,,Uttar Pradesh,Sikh
+64,Rachel Abraham,38,Female,Economy,9E,Ahmedabad,,London Gatwick,,2,,Yes,,Business,,Rear,,Yes,Not Survived,East,OBC,Retired,With Family,,Uttar Pradesh,Christian
+65,Rajeshwari Iyengar,73,Female,Economy,19A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,South,OBC,Self-Employed,With Family,,Karnataka,Hindu
+66,Lubna Sultana,31,Female,Economy,14F,Ahmedabad,,London Gatwick,,2,,Yes,,Leisure,,Middle,,Yes,Not Survived,East,General,Business,With Family,,Tamil Nadu,Muslim
+67,Jagdeep Singh,48,Male,Economy,22D,Ahmedabad,,London Gatwick,,2,,Yes,,Business,,Front,,Yes,Not Survived,East,OBC,Student,With Family,,West Bengal,Sikh
+68,Paul Francis,22,Male,Economy,22E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,West,OBC,Retired,With Family,,Karnataka,Christian
+69,Gopal Krishna,64,Male,Economy,15F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,East,OBC,Homemaker,With Family,,Maharashtra,Hindu
+70,Saifuddin Khan,36,Male,Business,15A,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,East,General,Other,Single,,Maharashtra,Muslim
+71,Avneet Kaur,53,Male,Economy,13B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,General,Self-Employed,With Family,,Punjab,Sikh
+72,Sarah Benjamin,29,Female,Economy,10E,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,West,SC,Retired,Single,,Tamil Nadu,Christian
+73,Tejaswini Prasad,70,Female,Economy,28B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,West,General,Business,With Family,,Uttar Pradesh,Hindu
+74,Hina Rizvi,41,Female,Economy,5D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,West,ST,Retired,With Family,,Maharashtra,Muslim
+75,Ravinder Singh,56,Male,Economy,5A,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,East,OBC,Student,With Family,,Karnataka,Sikh
+76,Isaac Luke,25,Male,Economy,28E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,North,OBC,Retired,Single,,Uttar Pradesh,Christian
+77,Aditya Krishnan,60,Male,Economy,6F,Ahmedabad,,London Gatwick,,2,,Yes,,Business,,Front,,Yes,Not Survived,East,General,Homemaker,With Family,,West Bengal,Hindu
+78,Junaid Akhtar,34,Female,Economy,6B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,Central,Other,Other,With Family,,Tamil Nadu,Muslim
+79,Kamaljeet Kaur,43,Female,Economy,29D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,East,General,Student,With Family,,Tamil Nadu,Sikh
+80,Esther Philip,21,Male,Economy,28C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,ST,Retired,Single,,Karnataka,Christian
+81,Shreya Rao,66,Female,Economy,13C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,West,General,Self-Employed,Single,,Maharashtra,Hindu
+82,Samina Begum,39,Female,Economy,8F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,North,OBC,Retired,With Family,,Karnataka,Muslim
+83,Gurvinder Singh,74,Male,Economy,30C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,East,SC,Student,Single,,Karnataka,Sikh
+84,Naomi Samuel,28,Female,Economy,26C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,South,General,Business,Single,,Uttar Pradesh,Christian
+85,Mahesh Babu,50,Male,Economy,28E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,West,OBC,Homemaker,With Family,,West Bengal,Hindu
+86,Aslam Farooqi,32,Female,Economy,12A,Ahmedabad,,London Gatwick,,2,,Yes,,Leisure,,Rear,,Yes,Not Survived,South,ST,Retired,Single,,Uttar Pradesh,Muslim
+87,Kirandeep Kaur,61,Female,Economy,4B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,South,OBC,Other,With Family,,Karnataka,Sikh
+88,Gabriel Thomas,23,Male,Business,23E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,West,General,Self-Employed,With Family,,Karnataka,Christian
+89,Ritu Ghosh,47,Female,Economy,8C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,SC,Retired,Single,,Punjab,Hindu
+90,Tabassum Fatima,35,Female,First,7F,Ahmedabad,,London Gatwick,,2,,Yes,,Leisure,,Front,,Yes,Not Survived,South,Other,Business,With Family,,Punjab,Muslim
+91,Parminder Singh,76,Male,Economy,7B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,South,General,Student,With Family,,Maharashtra,Sikh
+92,Lydia Joseph,30,Female,Economy,5A,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,SC,Retired,With Family,,Gujarat,Christian
+93,Dinesh Yadav,58,Male,Economy,15C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,North,General,Student,With Family,,Karnataka,Hindu
+94,Rashid Qureshi,27,Male,Economy,2D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,West,OBC,Retired,With Family,,Maharashtra,Muslim
+95,Rajwinder Kaur,68,Male,Business,20F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,Central,OBC,Homemaker,Single,,Punjab,Sikh
+96,Simon D’Cruz,44,Female,Economy,24B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,West,ST,Other,With Family,,Karnataka,Christian
+97,Pallavi Singh,42,Female,Economy,5F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,East,Other,Retired,With Family,,West Bengal,Hindu
+98,Mariam Noor,77,Female,First,4D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,North,OBC,Self-Employed,With Family,,Gujarat,Muslim
+99,Amanpreet Kaur,37,Male,Economy,5F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,SC,Business,With Family,,West Bengal,Sikh
+100,Deborah David,54,Female,Economy,20F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,General,Retired,Single,,Karnataka,Christian
+101,Harish Chandra,63,Male,Economy,19F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,OBC,Homemaker,With Family,,Maharashtra,Hindu
+102,Zeeshan Siddiqui,46,Male,Business,11E,Ahmedabad,,London Gatwick,,2,,Yes,,Business,,Middle,,Yes,Not Survived,North,OBC,Student,With Family,,Tamil Nadu,Muslim
+103,Indrani Singh,21,Female,Economy,14C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,Central,General,Other,With Family,,Maharashtra,Sikh
+104,Naveen D’Souza,55,Male,Economy,2A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,East,OBC,Self-Employed,With Family,,Tamil Nadu,Christian
+105,Sunita Yadav,40,Female,Business,18F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,General,Business,Single,,Punjab,Hindu
+106,Farah Naaz,69,Female,Economy,19D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,SC,Homemaker,With Family,,Uttar Pradesh,Muslim
+107,Baljeet Kaur,31,Male,First,14A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,East,General,Student,With Family,,Maharashtra,Sikh
+108,Roshan Thomas,26,Male,Economy,4E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,South,OBC,Other,With Family,,Maharashtra,Christian
+109,Gaurav Srivastava,72,Male,Economy,3B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,Central,General,Retired,With Family,,Uttar Pradesh,Hindu
+110,Najeeba Ahmed,38,Female,Economy,3D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,North,OBC,Self-Employed,With Family,,Karnataka,Muslim
+111,Kanwali Singh,59,Female,Economy,21A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,Central,General,Business,With Family,,West Bengal,Sikh
+112,Lincy George,24,Female,Economy,15A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,South,SC,Homemaker,With Family,,Tamil Nadu,Christian
+113,Meenakshi Pandey,65,Female,Economy,6C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,North,OBC,Student,With Family,,Karnataka,Hindu
+114,Iqra Javed,33,Female,Economy,13C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,ST,Retired,With Family,,Uttar Pradesh,Muslim
+115,Sundari Singh,48,Female,Economy,5E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,East,General,Other,Single,,Uttar Pradesh,Sikh
+116,Ancy Mathew,22,Female,Business,3F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,South,General,Self-Employed,With Family,,Maharashtra,Christian
+117,Yami Gupta,67,Female,Economy,3C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,Central,General,Student,With Family,,Maharashtra,Hindu
+118,Shahnaz Parveen,36,Male,Economy,26B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,Central,SC,Business,Single,,Maharashtra,Muslim
+119,Rajinder Singh,53,Male,Economy,26D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,East,ST,Other,With Family,,Maharashtra,Sikh
+120,Vinita D’Costa,29,Female,Economy,5C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,Central,OBC,Homemaker,With Family,,Maharashtra,Christian
+121,Kajal Bansal,70,Female,Economy,5D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,North,General,Retired,With Family,,Maharashtra,Hindu
+122,Nazma Bano,41,Female,Economy,12B,Ahmedabad,,London Gatwick,,2,,Yes,,Leisure,,Middle,,Yes,Not Survived,South,OBC,Self-Employed,With Family,,Punjab,Muslim
+123,Jaswinder Singh,56,Male,Economy,16D,Ahmedabad,,London Gatwick,,2,,Yes,,Leisure,,Front,,Yes,Not Survived,South,OBC,Business,With Family,,Tamil Nadu,Sikh
+124,Rita D’Souza,25,Female,Economy,8C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,West,OBC,Student,With Family,,West Bengal,Christian
+125,Ashok Kumar,60,Female,Economy,10D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,SC,Other,With Family,,West Bengal,Hindu
+126,Faheem Khan,34,Male,Economy,18A,Ahmedabad,,London Gatwick,,2,,Yes,,Leisure,,Rear,,Yes,Not Survived,East,General,Retired,Single,,Karnataka,Muslim
+127,Gursharan Kaur,43,Female,Economy,21A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,General,Self-Employed,With Family,,Punjab,Sikh
+128,Melvin D’Silva,21,Female,Economy,16F,Ahmedabad,,London Gatwick,,2,,Yes,,Leisure,,Front,,Yes,Not Survived,South,ST,Student,Single,,Karnataka,Christian
+129,Rina Kumari,66,Female,Economy,13E,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,North,General,Homemaker,With Family,,Punjab,Hindu
+130,Nusrat Jahan,39,Female,Business,24D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,West,General,Retired,With Family,,Punjab,Muslim
+131,Manpreet Singh,74,Female,Business,3D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,General,Other,With Family,,West Bengal,Sikh
+132,Gloria Fernandes,28,Female,Economy,23D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,West,OBC,Self-Employed,Single,,Gujarat,Christian
+133,Vivek Sharma,50,Male,Business,12E,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,General,Business,With Family,,Gujarat,Hindu
+134,Sajid Ali,32,Male,Economy,12C,Ahmedabad,,London Gatwick,,2,,Yes,,Business,,Middle,,Yes,Not Survived,East,Other,Student,With Family,,Maharashtra,Muslim
+135,Harmeet Kaur,61,Female,Economy,11F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,West,OBC,Other,With Family,,Karnataka,Sikh
+136,Clara Pinto,23,Female,Economy,20C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,North,SC,Retired,With Family,,Gujarat,Christian
+137,Manisha Chauhan,47,Female,Business,22C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,South,General,Self-Employed,With Family,,Maharashtra,Hindu
+138,Aftab Hussain,35,Male,Economy,26D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,Central,OBC,Business,With Family,,Tamil Nadu,Muslim
+139,Rupali Kaur,76,Female,Business,16E,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,East,General,Student,With Family,,West Bengal,Sikh
+140,Joanna D’Mello,30,Female,Economy,21E,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,Central,OBC,Homemaker,With Family,,Uttar Pradesh,Christian
+141,Tushar Joshi,58,Male,Economy,29C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,General,Other,With Family,,Maharashtra,Hindu
+142,Nazia Sultana,27,Female,Economy,5B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,Central,General,Retired,With Family,,Gujarat,Muslim
+143,Gurleen Kaur,68,Female,Economy,9F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,Central,General,Self-Employed,With Family,,Punjab,Sikh
+144,Stephen Abraham,44,Male,Business,10D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,South,General,Business,With Family,,Uttar Pradesh,Christian
+145,Nisha Rawat,42,Female,Economy,13B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,SC,Student,With Family,,Gujarat,Hindu
+146,Shabana Parveen,77,Female,Business,28E,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,Central,OBC,Other,Single,,Tamil Nadu,Muslim
+147,Jasnoor Kaur,37,Female,Economy,16C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,South,SC,Retired,With Family,,Tamil Nadu,Sikh
+148,Elijah Thomas,54,Female,First,22D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,ST,Self-Employed,With Family,,Gujarat,Christian
+149,Hemant Rawal,63,Female,First,18B,Ahmedabad,,London Gatwick,,2,,Yes,,Leisure,,Middle,,Yes,Not Survived,East,OBC,Business,With Family,,Gujarat,Hindu
+150,Amina Sheikh,46,Female,Economy,13C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,South,General,Student,With Family,,Gujarat,Muslim
+151,Karamjeet Singh,21,Male,Economy,11D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,General,Homemaker,Single,,Uttar Pradesh,Sikh
+152,Maria D’Souza,55,Female,Business,11E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,North,OBC,Other,With Family,,Tamil Nadu,Christian
+153,Kritika Bhatt,40,Female,Economy,28F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,Central,General,Retired,With Family,,West Bengal,Hindu
+154,Razia Khan,69,Female,Business,5F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,General,Self-Employed,With Family,,Maharashtra,Muslim
+155,Rajbir Singh,31,Male,Economy,30D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,Central,Other,Business,With Family,,Tamil Nadu,Sikh
+156,Cynthia George,26,Female,Economy,15E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,South,Other,Student,With Family,,Maharashtra,Christian
+157,Ravi Chauhan,72,Female,Economy,25C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,Central,Other,Other,Single,,Karnataka,Hindu
+158,Lubna Khan,38,Female,Economy,18D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,East,SC,Retired,With Family,,Tamil Nadu,Muslim
+159,Gurjit Kaur,59,Male,Economy,16B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,Central,General,Self-Employed,With Family,,Uttar Pradesh,Sikh
+160,Benjamin Paul,24,Male,Economy,21B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,South,OBC,Business,Single,,Maharashtra,Christian
+161,Namrata Singh,65,Female,Economy,16F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,North,SC,Student,With Family,,Uttar Pradesh,Hindu
+162,Saira Bano,33,Female,Economy,30B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,West,OBC,Homemaker,Single,,Punjab,Muslim
+163,Amarjeet Singh,48,Female,Economy,1C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,Central,SC,Other,Single,,Tamil Nadu,Sikh
+164,Rebecca D’Costa,22,Female,Economy,11B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,East,Other,Retired,With Family,,Maharashtra,Christian
+165,Sandeep Rana,67,Male,Economy,29D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,South,OBC,Self-Employed,With Family,,Maharashtra,Hindu
+166,Zainab Mirza,36,Female,Economy,8D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,East,General,Business,With Family,,Tamil Nadu,Muslim
+167,Jasdeep Kaur,53,Female,Economy,22E,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,East,SC,Student,With Family,,Maharashtra,Sikh
+168,Pauline D’Souza,29,Male,First,24E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,South,Other,Homemaker,Single,,Punjab,Christian
+169,Rachna Bhatt,70,Female,Economy,15E,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,ST,Other,With Family,,Maharashtra,Hindu
+170,Nargis Jahan,41,Female,Economy,15A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,West,SC,Retired,With Family,,Tamil Nadu,Muslim
+171,Gurkamal Singh,56,Female,Economy,18D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,SC,Self-Employed,With Family,,Tamil Nadu,Sikh
+172,Lydia Fernandes,25,Female,Economy,18A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,South,General,Business,With Family,,Uttar Pradesh,Christian
+173,Akhilesh Kumar,60,Male,Business,12D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,Central,OBC,Homemaker,With Family,,Maharashtra,Hindu
+174,Shazia Parveen,34,Female,Economy,17B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,West,OBC,Student,With Family,,Tamil Nadu,Muslim
+175,Gurvinder Kaur,43,Male,Economy,15C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,OBC,Retired,With Family,,Gujarat,Sikh
+176,Naomi Pinto,21,Female,First,15E,Ahmedabad,,London Gatwick,,2,,Yes,,Business,,Middle,,Yes,Not Survived,South,Other,Self-Employed,Single,,Gujarat,Christian
+177,Pooja Rawat,66,Female,Business,8F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,South,Other,Business,With Family,,Karnataka,Hindu
+178,Tasneem Qureshi,39,Female,Economy,19F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,General,Homemaker,With Family,,West Bengal,Muslim
+179,Harvinder Singh,74,Male,Economy,14B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,South,Other,Retired,With Family,,Tamil Nadu,Sikh
+180,Esther D’Mello,28,Male,Business,14D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,SC,Other,With Family,,West Bengal,Christian
+181,Rajendra Singh,50,Male,Economy,2C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,Other,Self-Employed,With Family,,Maharashtra,Hindu
+182,Rubina Bano,32,Female,Economy,10A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,West,OBC,Business,With Family,,Maharashtra,Muslim
+183,Gurpreet Singh,61,Female,Economy,18C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,General,Homemaker,With Family,,Punjab,Sikh
+184,Grace Thomas,23,Female,Economy,25C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,North,Other,Retired,With Family,,Tamil Nadu,Christian
+185,Suman Kumari,47,Female,Business,11B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,West,Other,Other,Single,,Tamil Nadu,Hindu
+186,Fahim Qadri,35,Female,Economy,6B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,North,OBC,Self-Employed,With Family,,Gujarat,Muslim
+187,Jasleen Kaur,76,Female,Economy,8A,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,Central,General,Business,Single,,Uttar Pradesh,Sikh
+188,Rachel D’Souza,30,Female,Economy,18E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,East,SC,Student,With Family,,Tamil Nadu,Christian
+189,Vikrant Sharma,58,Male,Business,4A,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,East,General,Homemaker,With Family,,Tamil Nadu,Hindu
+190,Nazia Ahmed,27,Female,Economy,23B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,General,Retired,With Family,,Gujarat,Muslim
+191,Manjot Singh,68,Male,Business,16D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,North,General,Other,With Family,,West Bengal,Sikh
+192,Sarah D’Costa,44,Female,First,30A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,East,General,Self-Employed,With Family,,Punjab,Christian
+193,Neelam Joshi,42,Male,Economy,30A,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,Central,General,Business,Single,,Punjab,Hindu
+194,Aamir Sheikh,77,Male,Economy,3E,Ahmedabad,,London Gatwick,,2,,Yes,,Leisure,,Front,,Yes,Not Survived,North,OBC,Homemaker,With Family,,West Bengal,Muslim
+195,Baljinder Kaur,37,Male,Economy,1F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,SC,Student,With Family,,Tamil Nadu,Sikh
+196,Joan Fernandes,54,Female,Economy,10B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,South,OBC,Other,With Family,,Gujarat,Christian
+197,Ramesh Rawal,63,Male,Economy,15C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,Central,SC,Self-Employed,With Family,,Gujarat,Hindu
+198,Sana Qureshi,46,Female,Economy,20E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,North,OBC,Business,Single,,Maharashtra,Muslim
+199,Guriya Kaur,36,Female,Economy,22D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,South,General,Homemaker,With Family,,Punjab,Sikh
+200,Clara Abraham,58,Female,Business,8F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,Other,Retired,With Family,,West Bengal,Christian
+201,Kiran Chauhan,27,Female,Economy,15C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,ST,Other,With Family,,Maharashtra,Hindu
+202,Nasim Ali,65,Male,Economy,10F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,East,OBC,Self-Employed,With Family,,West Bengal,Muslim
+203,Jasmeet Singh,44,Female,Economy,6F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,South,General,Business,Single,,Gujarat,Sikh
+204,Lincy D’Mello,23,Female,Economy,22D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,West,OBC,,With Family,,Tamil Nadu,Christian
+205,Radhika Bhatt,69,Male,Economy,14E,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,South,General,,With Family,,West Bengal,Hindu
+206,Shabana Khan,38,Female,Economy,22F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,OBC,,Single,,West Bengal,Muslim
+207,preeti Kaur,52,Female,Economy,8D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,North,OBC,,With Family,,Gujarat,Sikh
+208,Teresa Pinto,31,Female,Economy,5C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,OBC,,With Family,,Gujarat,Christian
+209,Sanjay Rana,74,Male,Economy,4A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,South,ST,,With Family,,West Bengal,Hindu
+210,Rubina Mirza,26,Female,Business,8D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,Central,General,,With Family,,Tamil Nadu,Muslim
+211,Harpreeta Kaur,47,Female,Economy,7C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,Central,OBC,,With Family,,Gujarat,Sikh
+212,Angela George,61,Female,First,17F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,OBC,,With Family,,Punjab,Christian
+213,Anjali Rawat,29,Female,Economy,19A,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,General,,With Family,,West Bengal,Hindu
+214,Sajida Bano,55,Female,Economy,14B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,West,OBC,,With Family,,Tamil Nadu,Muslim
+215,Gurpreet Singh,33,Male,Economy,1D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,West,OBC,,With Family,,Maharashtra,Sikh
+216,Maria Thomas,70,Female,Economy,26B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,West,OBC,,Single,,West Bengal,Christian
+217,Pradeep Joshi,42,Female,Economy,4C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,West,SC,,With Family,,Punjab,Hindu
+218,Zoya Parveen,24,Female,Economy,10A,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,North,ST,,With Family,,Uttar Pradesh,Muslim
+219,Manpreet Kaur,63,Male,Business,28F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,South,Other,,With Family,,Karnataka,Sikh
+220,Rebecca Fernandes,35,Female,Economy,11F,Ahmedabad,,London Gatwick,,2,,Yes,,Business,,Front,,Yes,Not Survived,West,OBC,,Single,,Maharashtra,Christian
+221,Shweta Chauhan,73,Female,Economy,8B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,Central,General,,With Family,,Tamil Nadu,Hindu
+222,Aftab Qureshi,28,Male,Economy,13E,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,West,ST,,Single,,Punjab,Muslim
+223,Jaswinder Kaur,49,Male,Economy,15F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,West,General,,With Family,,Punjab,Sikh
+224,Grace Watkins,67,Female,First,19B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,General,,With Family,,Tamil Nadu,Christian
+225,Mohit Bhatt,39,Male,Economy,7F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,East,General,,With Family,,Uttar Pradesh,Hindu
+226,Nargis Bano,53,Female,Economy,21C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,North,General,,With Family,,Maharashtra,Muslim
+227,Gurudev Kaur,30,Male,Economy,1A,Ahmedabad,,London Gatwick,,2,,Yes,,Leisure,,Middle,,Yes,Not Survived,West,General,,With Family,,Punjab,Sikh
+228,Rachel Pinto,76,Female,Economy,12C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,South,ST,,With Family,,Uttar Pradesh,Christian
+229,Komal Rana,25,Female,Economy,24B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Rear,,Yes,Not Survived,North,OBC,,Single,,West Bengal,Hindu
+230,Sana Sheikh,60,Female,Economy,14C,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,Central,SC,,With Family,,Uttar Pradesh,Muslim
+231,Baldev Rana,34,Male,Economy,29C,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,General,,Single,,Tamil Nadu,Sikh
+232,Joanna George,71,Female,Economy,16F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Rear,,Yes,Not Survived,East,Other,,Single,,Tamil Nadu,Christian
+233,Tarun Rawal,46,Male,Economy,6D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,North,General,,With Family,,Karnataka,Hindu
+234,Lubna Mirza,22,Female,Economy,25D,Ahmedabad,,London Gatwick,,2,,Yes,,Business,,Front,,Yes,Not Survived,East,SC,,Single,,Maharashtra,Muslim
+235,Jaspreet Ragi,64,Male,Economy,19F,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,West,SC,,With Family,,Maharashtra,Sikh
+236,Lydia D’Souza,37,Female,Economy,4D,Ahmedabad,,London Gatwick,,2,,No,,Business,,Front,,Yes,Not Survived,South,SC,,With Family,,Karnataka,Christian
+237,Ruchi Singh,54,Female,Economy,9B,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Middle,,Yes,Not Survived,North,General,,With Family,,Tamil Nadu,Hindu
+238,Nazma Parveen,32,Female,Economy,9F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,Central,General,,With Family,,Gujarat,Muslim
+239,Gunjan Kumar,75,Male,Economy,24A,Ahmedabad,,London Gatwick,,2,,Yes,,Business,,Front,,Yes,Not Survived,West,OBC,,With Family,,Punjab,Hindu
+240,Sarah Fernandes,40,Female,Economy,24F,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,North,OBC,,With Family,,Gujarat,Christian
+241,Yash Chauhan,57,Male,Economy,2D,Ahmedabad,,London Gatwick,,2,,No,,Leisure,,Front,,Yes,Not Survived,Central,SC,,With Family,,West Bengal,Hindu
+242,Shabnam Khan,42,Female,First,20B,Ahmedabad,,London Gatwick,,2,,No,,Business,,Middle,,Yes,Not Survived,Central,General,,With Family,,Tamil Nadu,Muslim

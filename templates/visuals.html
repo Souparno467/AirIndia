@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizations</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="page-shell">
+        <div class="content-card">
+            <div class="content-scroll">
+                <h1> Data Visualizations</h1>
+
+                {% for title, img in plots.items() %}
+                    <h2>{{ title }}</h2>
+                    <img src="data:image/png;base64,{{ img }}" alt="{{ title }}">
+                {% endfor %}
+
+                <div class="actions">
+                    <a class="btn btn-secondary" href="/"> Back Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

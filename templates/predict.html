@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction </title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="page-shell">
+        <div class="content-card">
+            <div class="content-scroll">
+                <h1>Prediction Form</h1>
+
+                <form method="POST">
+                    {% for col in columns %}
+                        <label>{{ col }}:
+                            {% if col in label_encoders %}
+                                <select name="{{ col }}">
+                                    {% for option in label_encoders[col].classes_ %}
+                                        <option value="{{ option }}">{{ option }}</option>
+                                    {% endfor %}
+                                </select>
+                            {% else %}
+                                <input type="text" name="{{ col }}" placeholder="Enter {{ col }}">
+                            {% endif %}
+                        </label>
+                    {% endfor %}
+                    <div class="actions">
+                        <input type="submit" class="btn" value=" Predict">
+                        <a class="btn btn-secondary" href="/"> Back Home</a>
+                    </div>
+                </form>
+
+                {% if prediction %}
+                    <h2> Prediction Result</h2>
+                    <p><b>{{ prediction }}</b></p>
+                    <p>Model Accuracy: <b>{{ accuracy*100 | round(2) }}%</b></p>
+                    <pre>{{ report }}</pre>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</body>
+</html>

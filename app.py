@@ -3,7 +3,7 @@ import base64
 import pandas as pd
 import numpy as np
 import matplotlib
-matplotlib.use('Agg')  # Use non-GUI backend
+matplotlib.use('Agg') 
 import matplotlib.pyplot as plt
 import seaborn as sns
 from mpl_toolkits.mplot3d import Axes3D
@@ -15,7 +15,7 @@ from sklearn.metrics import accuracy_score, classification_report
 
 app = Flask(__name__)
 
-# Load and prepare data
+# Loading and preparing data
 df = pd.read_csv("AirIndia.csv")
 df = df.dropna(axis=1, how="all")   
 df.columns = df.columns.str.strip().str.upper()   
@@ -25,7 +25,7 @@ df_encoded = df.copy()
 label_encoders = {}
 
 for col in df_encoded.select_dtypes(include=['object']).columns:
-    if col != "OUTCOME":  # skip OUTCOME for now
+    if col != "OUTCOME": 
         le = LabelEncoder()
         df_encoded[col] = le.fit_transform(df_encoded[col].astype(str))
         label_encoders[col] = le
@@ -59,15 +59,14 @@ def index():
 def visuals():
     plots = {}
     
-    # Set style for all plots
+ 
     plt.style.use('dark_background')
     sns.set_palette("husl")
     
-    # Get numeric and categorical columns
+  
     numeric_cols = df.select_dtypes(include=[np.number]).columns.tolist()
     categorical_cols = df.select_dtypes(include=['object']).columns.tolist()
     
-    # Remove 'OUTCOME' from lists for plotting
     if 'OUTCOME' in numeric_cols:
         numeric_cols.remove('OUTCOME')
     if 'OUTCOME' in categorical_cols:
@@ -126,10 +125,10 @@ def visuals():
         ax.set_title("Correlation Heatmap", fontsize=16, color='#e8f0fe')
         plots["Heatmap"] = plot_to_base64(fig)
 
-    # Plot 5+: Pie charts for categorical columns
+    # Plot 5+: Pie charts
     colors = ['#4da3ff', '#ff6b9d', '#4dffb8', '#ffd84d', '#ff8c42', '#9d4dff', '#4dffff', '#ff4d9d']
     
-    for cat_col in categorical_cols[:5]:  # Limit to first 5 categorical columns
+    for cat_col in categorical_cols[:5]: 
         if cat_col in df.columns:
             fig, ax = plt.subplots(figsize=(8, 8))
             fig.patch.set_facecolor('#0a0e1a')
